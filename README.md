@@ -10,7 +10,7 @@
 - 🔭 Currently building **MERN stack projects** & React dashboards  
 - 📚 Learning **AI, ML, Deep Learning & DBMS**  
 - 💼 Worked on **Real-time Project Management System @ RDL Technologies**  
-- 🧠 Interested in **Distributed Systems, Reinforcement Learning, and Deep Learning**  
+- 🧠 Interested in **Machine Learning, Deep Learning and Full-Stack Development**  
 - 👨‍🏫 Love teaching concepts simply — DBMS, DSA, OOPS  
 - 📫 Reach me at: **hemanthbg2569@gmail.com**
 
@@ -18,12 +18,11 @@
 
 ## 🔗 Socials
 <p>
-  <!-- Replace `your-linkedin-id` with your actual LinkedIn handle -->
-  <a href="https://www.linkedin.com/in/your-linkedin-id" target="_blank">
+  <a href="https://www.linkedin.com/in/hemanth-b-g-263758245/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
-  <a href="mailto:hemanthbgpvt@gmail.com">
+  <a href="mailto:hemanthbg2569@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
@@ -33,49 +32,58 @@
 ## 🛠️ Languages & Tools
 
 <p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40"/>
+  <!-- C++ -->
+  <img title="C++" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="36" />
+  <!-- Java -->
+  <img title="Java" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="36" />
+  <!-- React -->
+  <img title="React" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="36" />
+  <!-- SQL (represented with MySQL icon for SQL) -->
+  <img title="SQL (MySQL)" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="36" />
+  <!-- MongoDB -->
+  <img title="MongoDB" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="36" />
+  <!-- MySQL (already included, but keeping both as requested) -->
+  <img title="MySQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="36" />
+  <!-- Node -->
+  <img title="Node.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="36" />
+  <!-- HTML5 -->
+  <img title="HTML5" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="36" />
+  <!-- CSS3 -->
+  <img title="CSS3" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="36" />
+  <!-- Git -->
+  <img title="Git" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="36" />
+  <!-- GitHub (icon) -->
+  <img title="GitHub" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="36" />
 </p>
 
 ---
 
 ## 📊 GitHub Stats & Widgets
 
-<!-- Main stats & top langs -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HEMANTH-B-G-01-03&show_icons=true&theme=tokyonight" height="160"/>
+  <!-- Main stats (shows total commits last year among other stats) -->
+  <img src="https://github-readme-stats.vercel.app/api?username=HEMANTH-B-G-01-03&show_icons=true&theme=tokyonight" height="170" alt="Hemanth's GitHub Stats" />
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HEMANTH-B-G-01-03&layout=compact&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HEMANTH-B-G-01-03&layout=compact&theme=tokyonight" height="170" alt="Top Languages" />
 </p>
 
-<!-- Streaks & contributions — matches the 'cards' style you uploaded -->
 <p align="center">
-  <!-- Streak stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HEMANTH-B-G-01-03&theme=tokyonight" alt="GitHub Streak" />
+  <!-- Streak & trophies (styled like the dashboard image you uploaded) -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HEMANTH-B-G-01-03&theme=tokyonight" alt="Streak Stats" />
   &nbsp;
-  <!-- Profile trophy -->
   <img src="https://github-profile-trophy.vercel.app/?username=HEMANTH-B-G-01-03&theme=tokyonight&no-frame=true&margin-w=10" alt="Trophies" />
 </p>
 
-<!-- Optional contribution chart (small) -->
-<p align="center">
-  <!-- Contribution calendar image — optional, shows contributions like the calendar on your profile -->
-  <img src="https://github.com/HEMANTH-B-G-01-03.png" alt="avatar" width="0" height="0" />
-</p>
+> **Note:** The first card above includes **Total Commits (last year)** (this is the standard field provided by the `github-readme-stats` service and reflects "last year → present").
 
 ---
 
 ## 🎯 Achievements
-- 🥇 Built a **real-time Project Management System** for a tech company  
+- 🥇 Built a **Real-time Project Management System** for a tech company  
 - 📱 Developed multiple **MERN applications**  
 - 🎓 Active member of **SOSC** for Web Development & Competitive Coding  
 - 🧪 Working on **Epilepsy Detection using LSTM (Deep Learning)**  
+- 🏆 **Patent granted** for the final-year project: *Epilepsy Detection System* (add patent number/details if you want it shown)
 
 ---
 
