@@ -42,8 +42,8 @@
   <img title="SQL (MySQL)" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="36" />
   <!-- MongoDB -->
   <img title="MongoDB" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="36" />
-  <!-- MySQL (already included, but keeping both as requested) -->
-  <img title="MySQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="36" />
+
+ 
   <!-- Node -->
   <img title="Node.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="36" />
   <!-- HTML5 -->
