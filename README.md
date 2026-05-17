@@ -3,7 +3,9 @@
 <p align="center">
   🚀 MTech CSE Student | Full-Stack Developer | MERN | Java | AI/ML  
 </p>
-
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=HEMANTH-B-G-01-03.HEMANTH-B-G-01-03" alt="visitors"/>
+</p>
 ---
 
 ## 🧑‍💻 About Me
@@ -54,6 +56,11 @@
   <img title="Git" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="36" />
   <!-- GitHub (icon) -->
   <img title="GitHub" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="36" />
+  <!-- Docker -->
+<img title="Docker" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="36" />
+
+<!-- Kubernetes -->
+<img title="Kubernetes" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" width="36" />
 </p>
 
 ---
