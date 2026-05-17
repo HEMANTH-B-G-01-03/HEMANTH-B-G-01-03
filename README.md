@@ -6,7 +6,6 @@
 <p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=HEMANTH-B-G-01-03.HEMANTH-B-G-01-03" alt="visitors"/>
 </p>
----
 
 ## 🧑‍💻 About Me
 - 🔭 Currently building **MERN stack projects** & React dashboards  
